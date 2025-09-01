@@ -1,0 +1,110 @@
+/* --- Global Style --- */
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  text-align: center;
+}
+
+/* --- Card Style --- */
+.card {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 450px;
+  box-sizing: border-box; /* Agar padding tidak menambah lebar */
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 15px 0;
+  color: #333;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.gif {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+/* --- Buttons Style --- */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  /* 'position: relative;' SUDAH DIHAPUS DARI SINI */
+}
+
+button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  transition: all 0.1s ease; /*<-- Ganti jadi 0.1s atau 0.05s */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#yes-btn {
+  background: linear-gradient(45deg, #28a745, #218838);
+  border: 2px solid #207732;
+}
+
+#yes-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+#no-btn {
+  background: linear-gradient(45deg, #dc3545, #c82333);
+  border: 2px solid #b02a37;
+}
+
+#no-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(220, 53, 69, 0.4);
+}
+
+/* Class ini akan ditambahkan oleh JS saat tombol 'No' mulai lari */
+.is-running {
+  position: absolute;
+}
+
+/* --- Responsiveness for Mobile --- */
+@media (max-width: 600px) {
+  .card {
+    padding: 20px 25px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
