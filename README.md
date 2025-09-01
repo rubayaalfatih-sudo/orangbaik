@@ -1,0 +1,2 @@
+# orangbaik
+untukmu orang baik
